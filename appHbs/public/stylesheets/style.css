@@ -1,0 +1,215 @@
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+a {
+  color: #00B7FF;
+}
+
+/* Estilos para a página principal de basquete */
+.times-container {
+  margin: 20px 0;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.times-lista {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.times-lista li {
+  margin: 5px;
+}
+
+.times-lista a {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #1a237e;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.times-lista a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  background-color: #283593;
+}
+
+.info-section {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.times-destaque {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.time-card {
+  padding: 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.time-card:hover {
+  transform: scale(1.05);
+}
+
+.time-card h5 {
+  margin: 0 0 10px 0;
+  font-size: 1.2em;
+}
+
+.time-card p {
+  margin: 5px 0;
+  opacity: 0.9;
+}
+
+/* Estilos para as páginas de times específicos */
+.time-info {
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  margin: 20px 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Cores específicas de cada time */
+.time-info.lakers {
+  background: linear-gradient(135deg, #552583 0%, #FDB927 100%);
+}
+
+.time-info.warriors {
+  background: linear-gradient(135deg, #1D428A 0%, #FFC72C 100%);
+}
+
+.time-info.bulls {
+  background: linear-gradient(135deg, #CE1141 0%, #000000 100%);
+}
+
+.time-info.celtics {
+  background: linear-gradient(135deg, #007A33 0%, #BA9653 100%);
+}
+
+.time-info.heat {
+  background: linear-gradient(135deg, #98002E 0%, #F9A01B 100%);
+}
+
+.time-detalhes {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 15px;
+  margin: 20px 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.time-detalhes h3 {
+  margin-top: 20px;
+  margin-bottom: 15px;
+  font-size: 1.4em;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 8px;
+}
+
+.time-detalhes h3:first-of-type {
+  margin-top: 0;
+}
+
+.titulos-lista, .idolos-lista, .curiosidades-lista {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.titulos-lista li {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.idolos-lista li {
+  background: rgba(255, 215, 0, 0.3);
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  border: 1px solid rgba(255, 215, 0, 0.5);
+}
+
+.curiosidades-lista li {
+  width: 100%;
+  padding: 12px;
+  margin: 5px 0;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  border-left: 4px solid rgba(255, 255, 255, 0.5);
+}
+
+.botao-voltar {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s;
+}
+
+.botao-voltar:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: translateX(-5px);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  
+  .times-lista {
+    flex-direction: column;
+  }
+  
+  .times-lista li {
+    width: 100%;
+  }
+  
+  .times-lista a {
+    display: block;
+    text-align: center;
+  }
+  
+  .time-info {
+    padding: 20px;
+  }
+  
+  .titulos-lista li {
+    width: calc(50% - 10px);
+    text-align: center;
+  }
+}

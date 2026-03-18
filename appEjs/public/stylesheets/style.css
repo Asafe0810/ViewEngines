@@ -1,0 +1,230 @@
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  margin: 0;
+  color: #333;
+}
+
+h1, h2, h3, h4 {
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+a {
+  color: #00B7FF;
+  text-decoration: none;
+}
+
+/* Container principal */
+.categorias-container, .filmes-destaque, .info-section, .categoria-info {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.categorias-container h2, .filmes-destaque h2, .info-section h3 {
+  color: #333;
+  text-shadow: none;
+  margin-top: 0;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+}
+
+/* Lista de categorias */
+.categorias-lista {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.categorias-lista li {
+  margin: 5px;
+}
+
+.categorias-lista a {
+  display: inline-block;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.categorias-lista a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+/* Filmes em destaque */
+.filmes-destaque {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.destaque-marvel, .destaque-suspense {
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.destaque-marvel {
+  background: linear-gradient(135deg, #ed1d24 0%, #960c0f 100%);
+  color: white;
+}
+
+.destaque-suspense {
+  background: linear-gradient(135deg, #2c3e50 0%, #1a252f 100%);
+  color: white;
+}
+
+.destaque-marvel h3, .destaque-suspense h3 {
+  color: white;
+  margin-top: 0;
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+  padding-bottom: 8px;
+}
+
+.destaque-marvel ul, .destaque-suspense ul {
+  list-style: none;
+  padding: 0;
+}
+
+.destaque-marvel li, .destaque-suspense li {
+  padding: 8px;
+  margin: 5px 0;
+  background: rgba(255,255,255,0.2);
+  border-radius: 5px;
+  border-left: 3px solid rgba(255,255,255,0.5);
+}
+
+/* Página de categoria específica */
+.categoria-info {
+  color: #333;
+}
+
+.categoria-info.marvel {
+  border-left: 8px solid #ed1d24;
+}
+
+.categoria-info.suspense {
+  border-left: 8px solid #2c3e50;
+}
+
+.categoria-detalhes h3 {
+  color: #333;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 8px;
+}
+
+.categoria-detalhes h3:first-of-type {
+  margin-top: 0;
+}
+
+/* Grid de filmes */
+.filmes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.filme-card {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.filme-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.filme-card h4 {
+  color: #333;
+  margin: 0 0 10px 0;
+  font-size: 1.2em;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 5px;
+}
+
+.filme-card p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.filme-card strong {
+  color: #333;
+}
+
+/* Curiosidades */
+.curiosidades-lista {
+  list-style: none;
+  padding: 0;
+}
+
+.curiosidades-lista li {
+  padding: 12px;
+  margin: 10px 0;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Botão voltar */
+.botao-voltar {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.botao-voltar:hover {
+  transform: translateX(-5px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  
+  .filmes-destaque {
+    grid-template-columns: 1fr;
+  }
+  
+  .categorias-lista {
+    flex-direction: column;
+  }
+  
+  .categorias-lista li {
+    width: 100%;
+  }
+  
+  .categorias-lista a {
+    display: block;
+    text-align: center;
+  }
+  
+  .filmes-grid {
+    grid-template-columns: 1fr;
+  }
+}

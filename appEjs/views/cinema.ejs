@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <h1><%= title %></h1>
+    
+    <div class="categorias-container">
+      <h2>Categorias disponíveis:</h2>
+      
+      <ul class="categorias-lista">
+        <% categorias.forEach(function(categoria) { %>
+          <li>
+            <a href="/cinema/categoria/<%= categoria.toLowerCase() %>">
+              <%= categoria %>
+            </a>
+          </li>
+        <% }); %>
+      </ul>
+    </div>
+    
+    <div class="filmes-destaque">
+      <h2>Filmes em Destaque:</h2>
+      
+      <div class="destaque-marvel">
+        <h3>🎬 Marvel</h3>
+        <ul>
+          <% filmes.marvel.forEach(function(filme) { %>
+            <li><%= filme %></li>
+          <% }); %>
+        </ul>
+      </div>
+      
+      <div class="destaque-suspense">
+        <h3>🔪 Suspense</h3>
+        <ul>
+          <% filmes.suspense.forEach(function(filme) { %>
+            <li><%= filme %></li>
+          <% }); %>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="info-section">
+      <h3>Sobre Cinema:</h3>
+      <p>O cinema é a arte de contar histórias através de imagens em movimento.</p>
+      <p>Explore diferentes categorias e descubra filmes incríveis!</p>
+    </div>
+  </body>
+</html>

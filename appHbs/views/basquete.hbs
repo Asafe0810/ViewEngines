@@ -1,0 +1,41 @@
+<h1>{{title}}</h1>
+
+<div class="times-container">
+  <h2>Times da NBA disponíveis:</h2>
+  
+  <ul class="times-lista">
+    {{#each times}}
+      <li>
+        <a href="/basquete/time/{{this}}">{{this}}</a>
+      </li>
+    {{/each}}
+  </ul>
+</div>
+
+<div class="info-section">
+  <h3>Sobre a NBA:</h3>
+  <p>A NBA (National Basketball Association) é a principal liga de basquete profissional dos Estados Unidos.</p>
+  <p>Fundada em 1946, a liga conta com 30 times divididos entre Conferência Leste e Conferência Oeste.</p>
+  
+  <div class="times-destaque">
+    <h4>Times em destaque:</h4>
+    
+    <div class="time-card">
+      <h5>Lakers (Los Angeles Lakers)</h5>
+      <p>17 títulos da NBA</p>
+      <p>Conferência Oeste</p>
+    </div>
+    
+    <div class="time-card">
+      <h5>Warriors (Golden State Warriors)</h5>
+      <p>7 títulos da NBA</p>
+      <p>Conferência Oeste</p>
+    </div>
+    
+    <div class="time-card">
+      <h5>Bulls (Chicago Bulls)</h5>
+      <p>6 títulos da NBA</p>
+      <p>Conferência Leste</p>
+    </div>
+  </div>
+</div>

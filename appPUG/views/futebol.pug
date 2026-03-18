@@ -1,0 +1,27 @@
+extends layout
+
+block content
+  h1= title
+  
+  div.times-container
+    h2 Times disponíveis:
+    
+    ul.times-lista
+      each time in times
+        li
+          a(href='/futebol/time/' + time.toLowerCase()) #{time}
+  
+  div.info-section
+    h3 Sobre os times:
+    
+    div.internacional-info
+      h4 Internacional (Internacional de Porto Alegre)
+      p Fundado em 1909, o Sport Club Internacional é um dos principais clubes do Rio Grande do Sul.
+      p Cores: Vermelho e Branco
+      p Estádio: Beira-Rio
+    
+    div.barcelona-info
+      h4 Barcelona (FC Barcelona)
+      p Fundado em 1899, o Futbol Club Barcelona é um dos maiores clubes da Espanha e do mundo.
+      p Cores: Azul e Grená
+      p Estádio: Camp Nou

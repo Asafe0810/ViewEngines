@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %> - Cinema</title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <h1><%= categoria.nome %></h1>
+    
+    <div class="categoria-info <%= categoria.nome.toLowerCase().replace(' ', '-') %>">
+      <div class="categoria-detalhes">
+        <h3>📖 Sobre</h3>
+        <p><%= categoria.descricao %></p>
+        
+        <h3>🎥 Filmes</h3>
+        <div class="filmes-grid">
+          <% categoria.filmes.forEach(function(filme) { %>
+            <div class="filme-card">
+              <h4><%= filme.titulo %></h4>
+              <p><strong>Ano:</strong> <%= filme.ano %></p>
+              <p><strong>Diretor:</strong> <%= filme.diretor %></p>
+              <p><strong>Nota:</strong> ⭐ <%= filme.nota %>/10</p>
+            </div>
+          <% }); %>
+        </div>
+        
+        <h3>💡 Curiosidades</h3>
+        <ul class="curiosidades-lista">
+          <% categoria.curiosidades.forEach(function(curiosidade) { %>
+            <li><%= curiosidade %></li>
+          <% }); %>
+        </ul>
+      </div>
+      
+      <a href="/cinema" class="botao-voltar">← Voltar para categorias</a>
+    </div>
+  </body>
+</html>

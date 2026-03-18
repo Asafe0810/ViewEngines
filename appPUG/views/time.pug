@@ -1,0 +1,61 @@
+extends layout
+
+block content
+  h1 #{title}
+  
+  if nomeTime.toLowerCase() === 'internacional'
+    div.time-info.inter
+      h2 Sport Club Internacional
+      img(src='/images/Escudo_do_Sport_Club_Internacional.png', alt='Logo do Internacional', style='max-width: 200px;')
+      
+      h3 História
+      p O Sport Club Internacional, conhecido popularmente como Internacional ou Inter, é um clube de futebol brasileiro da cidade de Porto Alegre, capital do Rio Grande do Sul. Foi fundado em 4 de abril de 1909.
+      
+      h3 Títulos Principais
+      ul
+        li Mundial de Clubes FIFA: 2006
+        li Copa Libertadores da América: 2006 e 2010
+        li Campeonato Brasileiro: 1975, 1976 e 1979
+        li Copa do Brasil: 1992
+        li Recopa Sul-Americana: 2007 e 2011
+      
+      h3 Ídolos
+      ul
+       li Falcão
+       li Fernandão
+       li D'Alessandro
+       li Taffarel
+       li Valdomiro
+      
+      a(href='/futebol') Voltar para times
+  
+  else if nomeTime.toLowerCase() === 'barcelona'
+    div.time-info.barcelona
+      h2 Futbol Club Barcelona
+      img(src='/images/FCBarcelona.png', alt='Logo do Barcelona', style='max-width: 200px;')
+      
+      h3 História
+      p O Futbol Club Barcelona, conhecido popularmente como Barcelona ou Barça, é um clube de futebol espanhol da cidade de Barcelona, fundado em 29 de novembro de 1899.
+      
+      h3 Títulos Principais
+      ul
+        li Liga dos Campeões da UEFA: 1992, 2006, 2009, 2011, 2015
+        li Mundial de Clubes: 2009, 2011, 2015
+        li Campeonato Espanhol: 26 títulos
+        li Copa do Rei: 31 títulos
+        li Supercopa da Espanha: 13 títulos
+      
+      h3 Ídolos
+      ul
+        li Lionel Messi
+        li Johan Cruyff
+        li Xavi Hernández
+        li Andrés Iniesta
+        li Ronaldinho Gaúcho
+        li Carles Puyol
+      
+      a(href='/futebol') Voltar para times
+  
+  else
+    p Time não encontrado
+    a(href='/futebol') Ver lista de times

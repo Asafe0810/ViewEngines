@@ -1,0 +1,31 @@
+<h1>{{time.nome}}</h1>
+
+<div class="time-info {{time.cor}}">
+  <div class="time-detalhes">
+    <h3>📜 História</h3>
+    <p>{{time.historia}}</p>
+    
+    <h3>🏆 Títulos da NBA</h3>
+    <ul class="titulos-lista">
+      {{#each time.titulos}}
+        <li>{{this}}</li>
+      {{/each}}
+    </ul>
+    
+    <h3>⭐ Ídolos e Lendas</h3>
+    <ul class="idolos-lista">
+      {{#each time.idolos}}
+        <li>{{this}}</li>
+      {{/each}}
+    </ul>
+    
+    <h3>🔍 Curiosidades</h3>
+    <ul class="curiosidades-lista">
+      {{#each time.curiosidades}}
+        <li>{{this}}</li>
+      {{/each}}
+    </ul>
+  </div>
+  
+  <a href="/basquete" class="botao-voltar">← Voltar para lista de times</a>
+</div>
